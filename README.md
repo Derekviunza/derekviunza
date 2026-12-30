@@ -1,12 +1,13 @@
 # Derick Viunza Imbati
 
 **Senior Data Engineer · Big Data & Distributed Computing · Multi-Cloud Lakehouse Architecture**  
-Apache Spark (PySpark) · Hadoop / Parquet / Delta Lake · Databricks · Microsoft Fabric (`DP-700`) · Azure (`DP-203`) · AWS · GCP · AI & Research Data Platforms  
-📍 Nairobi, Kenya (`UTC+3` · Remote — EMEA / US East / Global) · 🎓 MSc Financial Engineering Candidate (WorldQuant University) · BSc Economics & Statistics (University of Nairobi)
+Apache Spark (PySpark) · Hadoop / Parquet / Delta Lake · Databricks · Microsoft Fabric (`DP-700`) · Azure · AWS · GCP · AI & Research Data Platforms  
+📍 Nairobi, Kenya (`UTC+3` · Remote — EMEA / US East / Global) · 🎓 BSc Economics & Statistics (University of Nairobi)
 
 [![Email](https://img.shields.io/badge/Email-derick.imbati%40gmail.com-1f2937?style=flat-square&logo=gmail&logoColor=white)](mailto:derick.imbati@gmail.com)
-[![Microsoft Certified](https://img.shields.io/badge/Microsoft%20Certified-DP--700%20%7C%20DP--203%20%7C%20PL--300-0078D4?style=flat-square&logo=microsoft&logoColor=white)](#certifications--education)
-[![CompTIA DataX](https://img.shields.io/badge/CompTIA-DataX-C8202F?style=flat-square)](#certifications--education)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Derick%20Viunza-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/derick-viunza/)
+[![Microsoft Certified](https://img.shields.io/badge/Microsoft%20Certified-DP--700%20%7C%20PL--300-0078D4?style=flat-square&logo=microsoft&logoColor=white)](#certifications--education)
+[![CompTIA DataX](https://img.shields.io/badge/CompTIA-DataX%20%7C%20SME-C8202F?style=flat-square)](#certifications--education)
 
 ---
 
@@ -15,7 +16,7 @@ Apache Spark (PySpark) · Hadoop / Parquet / Delta Lake · Databricks · Microso
 Over **7+ years** building distributed Big Data pipelines, multi-cloud lakehouses, and high-integrity research/commercial data platforms—including leading cloud data architecture for multi-institutional health & longitudinal research (**UZIMA-DS**, **LOSHAK**, **Afya Gemma**), forestry/carbon geospatial pipelines (**Komaza**), and multi-branch enterprise analytics (**Optica**, **Nation Media Group**).
 
 * **Big Data & Distributed Computing:** Apache Spark / PySpark performance tuning (skew salting, AQE, broadcast thresholds, executor sizing), Hadoop / HDFS / Parquet / Delta Lake storage layout & compaction, Databricks, and Apache Airflow.
-* **Cloud Lakehouse Architecture & FinOps:** Multi-cloud ingestion, archiving, and reconciliation across **Microsoft Fabric (`DP-700`)**, **Azure (`DP-203`)**, **GCP** (Cloud Run, GCS, BigQuery), and **AWS** (S3, Lambda), with automated cloud capacity optimization and governance controls.
+* **Cloud Lakehouse Architecture & FinOps:** Multi-cloud ingestion, archiving, and reconciliation across **Microsoft Fabric (`DP-700`)**, **Azure** (Data Factory, ADLS Gen2), **GCP** (Cloud Run, GCS, BigQuery), and **AWS** (S3, Lambda), with automated cloud capacity optimization and governance controls.
 * **Research Data Integrity & AI Engineering:** Geospatial & SurveyCTO/OCR forensic verification (dMRV), production RAG search, governance-safe MCP servers, and containerized Data-Engineering RLVR evaluation environments.
 
 ---
@@ -39,7 +40,7 @@ Over **7+ years** building distributed Big Data pipelines, multi-cloud lakehouse
 
 ```text
 Big Data & Compute   : Apache Spark · PySpark · Databricks · Hadoop / Parquet / Arrow · Delta Lake · Apache Airflow
-Cloud Platforms      : Microsoft Fabric (DP-700) · Azure (ADF, ADLS Gen2, Synapse, DP-203) · GCP (Cloud Run, GCS, BigQuery) · AWS (S3, Lambda)
+Cloud Platforms      : Microsoft Fabric (DP-700) · Azure (ADF, ADLS Gen2, Synapse) · GCP (Cloud Run, GCS, BigQuery) · AWS (S3, Lambda)
 Languages & BI       : Python · SQL (T-SQL, PostgreSQL, SQLite) · R · Power BI (PL-300) · Tableau · SAP HANA
 AI & Verification    : RLVR Verifiers · MCP Servers · RAG · NLP / Whisper · Geospatial dMRV · Docker · GitHub Actions CI/CD
 ```
@@ -49,8 +50,6 @@ AI & Verification    : RLVR Verifiers · MCP Servers · RAG · NLP / Whisper · 
 ### Certifications & Education
 
 * **Microsoft Certified: Fabric Data Engineer Associate (`DP-700`)**
-* **Microsoft Certified: Azure Data Engineer Associate (`DP-203`)**
 * **Microsoft Certified: Power BI Data Analyst Associate (`PL-300`)**
-* **CompTIA DataX (`DY0-001`)** — Data Science Expert
-* **MSc in Financial Engineering (In Progress)** — WorldQuant University
-* **BSc in Economics & Statistics** — University of Nairobi
+* **CompTIA DataX (`DY0-001`)** & **CompTIA Subject Matter Expert**
+* **BSc in Economics & Statistics (Second Class Upper)** — University of Nairobi
